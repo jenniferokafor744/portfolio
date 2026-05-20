@@ -1,0 +1,118 @@
+/* Main Recommendations Section Panel */
+.recommendations-section {
+  background-color: #030712; /* Matches your premium deep dark theme background */
+  padding: 100px 0;          /* Left/Right padding set to 0 so the slide spans edge-to-edge */
+  color: white;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;          /* Hides horizontal scrollbars */
+}
+
+.rec-heading {
+  color: #22d3ee; /* Glowing Cyan Accent color */
+  font-size: 1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  padding-left: 6%; /* Keeps alignment matched with upper site margins */
+  font-family: 'Sans-Serif', Arial, sans-serif;
+  font-weight: bold;
+}
+
+.rec-subheading {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  max-width: 900px;
+  line-height: 1.6;
+  margin-bottom: 60px;
+  padding-left: 6%;
+}
+
+/* THE SLIDING CONTAINER BOX WINDOW */
+.marquee-viewport {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+}
+
+/* THE CONVEYOR BELT TRACK PACK-PLANE */
+.marquee-track {
+  display: flex;
+  width: max-content; /* Extends layout out horizontally as far as the cards go */
+  flex-wrap: nowrap;  /* Forces all testimonial cards to sit side-by-side */
+  gap: 30px;
+  padding: 20px 0;
+  
+  /* Infinite slide timing: 25 seconds loop running linearly forever */
+  animation: scrollMarquee 25s linear infinite;
+}
+
+/* PAUSE CAROUSEL ON MOUSE HOVER: Allows clients to stop and read closely */
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* INDIVIDUAL RECOMMENDATION SLIDER CARD */
+.recommendation-card {
+  background-color: #090d16; /* Deep dark slate card style */
+  width: 420px;              /* Fixed uniform width for neat presentation boxes */
+  padding: 40px;
+  border-radius: 28px;       /* Smoothly curved corners matching your skills dashboard */
+  border: 1px solid #111827;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-shrink: 0;            /* Prevents cards from getting crushed or squeezed narrow */
+  transition: border-color 0.3s ease;
+}
+
+.recommendation-card:hover {
+  border-color: #22d3ee;     /* Turns glowing cyan when hovered */
+}
+
+/* Premium Quotation Graphics Accent */
+.rec-quote-icon {
+  color: rgba(34, 211, 238, 0.15);
+  font-size: 4rem;
+  font-family: 'Serif', Georgia, serif;
+  line-height: 0;
+  margin-bottom: 10px;
+  margin-top: 15px;
+}
+
+.rec-text {
+  color: #cbd5e1;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+/* Author Details Layout */
+.rec-author-info h4 {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.rec-author-info span {
+  font-size: 0.85rem;
+  color: #22d3ee; /* Cyan accent role title links */
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+
+/* ================= AUTOMATED HORIZONTAL MOTION LOOP ================= */
+@keyframes scrollMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Moves left exactly halfway through the combined track width */
+    transform: translateX(calc(-50% - 15px)); 
+  }
+}

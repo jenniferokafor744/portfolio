@@ -1,0 +1,137 @@
+/* Main Skills Section Layout Panel */
+.skills-section {
+  background-color: #030712; /* Matches your premium dark theme background */
+  padding: 100px 6%;
+  color: white;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.skills-heading {
+  color: #22d3ee; /* Glowing Cyan Accent color */
+  font-size: 1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-family: 'Sans-Serif', Arial, sans-serif;
+  font-weight: bold;
+  padding-left: 1%;
+}
+
+.skills-subheading {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  max-width: 900px;
+  line-height: 1.6;
+  margin-bottom: 60px;
+  padding-left: 1%;
+}
+
+/* WIDESCREEN GRID SYSTEM FOR SKILLS */
+.skills-grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal pillars splitting the screen width */
+  gap: 24px;                             /* Sharp, clean separation space */
+  width: 100%;
+  max-width: 1400px;                     /* Matches widescreen scale limits perfectly */
+  margin: 0 auto;
+}
+
+/* THE SKILL CARD PANEL CONTAINER */
+.skill-domain-card {
+  background-color: #090d16; /* Deep dark slate card fill */
+  border-radius: 28px;       /* Custom corner curves matching your contact setup */
+  padding: 45px 35px;
+  border: 1px solid #111827;
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;         /* Uniform panel height execution lines */
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Accentuation Highlight */
+.skill-domain-card:hover {
+  transform: translateY(-6px);
+  border-color: #22d3ee;     /* Outlines light up cyan on mouse hover */
+  box-shadow: 0 20px 40px -15px rgba(34, 211, 238, 0.12);
+}
+
+/* Header Sections inside Cards */
+.skill-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+/* Glow box icon wrappers */
+.skill-icon-glow {
+  background-color: rgba(34, 211, 238, 0.1); /* 10% Cyan layer transparent view */
+  color: #22d3ee;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.skill-card-header h2 {
+  font-size: 1.5rem;
+  font-family: 'Serif', Georgia, serif;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.skill-domain-card p {
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+/* THE PILLS CONTAINER FLEX WRAPPER */
+.skill-pills-wrapper {
+  display: flex;
+  flex-wrap: wrap; /* Lets pills flow naturally to the next line instead of crushing */
+  gap: 10px;
+  margin-top: auto; /* Pushes the entire stack uniformly to anchor at the card bottom */
+}
+
+/* Individual Pill Badges */
+.skill-pills-wrapper span {
+  background-color: #030712; /* Inset dark background styling matching input fields */
+  color: #cbd5e1;
+  padding: 8px 16px;
+  border-radius: 50px;       /* Smoothly curved pill profile lines */
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid #1f2937;
+  transition: border-color 0.2s ease, color 0.2s ease;
+  cursor: default;
+}
+
+/* Dynamic Pill Interaction Hover Change */
+.skill-pills-wrapper span:hover {
+  border-color: #22d3ee;     /* Individual capsule edge turns cyan on hover */
+  color: #22d3ee;
+}
+
+/* Responsive Adaptive Screen Formats */
+@media (max-width: 1150px) {
+  .skills-grid-container {
+    grid-template-columns: repeat(2, 1fr); /* Splits into 2 balanced columns on small laptops */
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-grid-container {
+    grid-template-columns: 1fr;            /* Standard sequential single-card line stack on mobile views */
+    gap: 25px;
+  }
+  .skills-section {
+    padding: 60px 5%;
+  }
+}

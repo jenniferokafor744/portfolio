@@ -1,0 +1,180 @@
+/* Main Section Containers */
+.experience-section {
+  background-color: #020617; /* Dark elegant background */
+  padding: 100px 5%;
+  color: white;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.section-heading {
+  color: #22d3ee;
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 50px;
+  padding-left: 2%;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+
+  animation: fadeInDown 0.8s ease-out forwards;
+}
+
+/* THE SIDE-BY-SIDE GRID FORM */
+.education-experience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Pushes columns to a clean 50/50 split */
+  gap: 40px;                     /* Balanced gap between columns */
+  width: 100%;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Individual Large Column Blocks */
+.experience-list-column {
+  background-color: #0b1120;     /* Dark slate card container backgrounds */
+  padding: 40px;
+  border-radius: 24px;           /* Smoothly rounded border borders */
+  border: 1px solid #1f2937;
+
+  opacity: 0;
+  animation: slideUpUp 1s cubic-bezier(0.16,1,0.3, 1) forwards;
+}
+
+/* Column Main Header Icons & Layout */
+.column-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.icon-box {
+  background-color: rgba(34, 211, 238, 0.1);
+  color: #22d3ee;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.column-header h2 {
+  font-size: 1.8rem;
+  font-family: 'Serif', Georgia, serif;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* THE DASHED TIMELINE GRAPHICS */
+.experience-card {
+  position: relative;
+  padding-left: 30px;
+  border-left: 1.5px dashed #334155; /* Creates vertical dashed line track */
+  margin-bottom: 35px;
+  text-align: left;
+  transition: border-color 0.3s ease;
+}
+
+.experience-card:last-child {
+  margin-bottom: 0; /* Clears trailing space for last card */
+  border-left: 1.5px solid transparent;
+}
+
+/* Teal Circle Head Indicator */
+.experience-card::before {
+  content: '';
+  position: absolute;
+  left: -7px;                       /* Perfect horizontal centering over track line */
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  background-color: #22d3ee;        /* Bright teal accent circle color */
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.6);
+
+  opacity: 0;
+  animation: glowIn 0.6s ease-out 0.8s forwards;
+}
+
+/* Typography Text Stylings */
+.duration {
+  display: block;
+  color: #22d3ee;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+/* Academic honors badge styling for your Upper Credit */
+.academic-badge {
+  display: inline-block;
+  background: rgba(34, 211, 238, 0.1); /* Subtle teal background glow */
+  color: #22d3ee;                      /* Teal text color */
+  padding: 6px 14px;
+  border-radius: 50px;                 /* Perfect pill shape */
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(34, 211, 238, 0.2);
+}
+
+.company {
+  display: block;
+  color: #ffffff;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-family: 'Sans-Serif', Arial, sans-serif;
+}
+
+.role-title {
+  display: block;
+  color: #94a3b8;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.experience-card p {
+  color: #94a3b8;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+@keyframes slideUpUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes glowIn {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Mobile Responsive Optimization Stack */
+@media (max-width: 992px) {
+  .education-experience-grid {
+    grid-template-columns: 1fr; /* Stacks column sets linearly when space is restricted */
+    gap: 30px;
+  }
+  .experience-section {
+    padding: 60px 5%;
+  }
+}

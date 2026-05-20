@@ -1,0 +1,41 @@
+/* .hamburger{
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  justify-content: space-between;
+  width: 28px;
+  height: 25px;
+  background: transparent;
+  border: none;
+  padding: 0;
+/* } */
+
+/* 
+@media (max-width:768px) {
+  .navbar {
+    padding: 20px;
+    flex-wrap: wrap;
+  } 
+  .hamburger {
+    display: flex;
+  }
+  .nav-links li a {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+  nav ul.active {
+    display: flex;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+  nav.navbar ul li a {
+    font-size: 18px;
+  }
+  .logo {
+    font-size: 24px;
+  }
+   
+}  */

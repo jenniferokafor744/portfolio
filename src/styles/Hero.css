@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.hero-container {
+    height: 100vh;
+    background-image: linear-gradient(rgba(10,15,30,0.6), rgba(10,15,30,0.6)), url('../assets/heroimage.png');
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+    animation: alternate 1s fadeIn ease-in-out;
+
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+
+}
+.button-group {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-container h1 {
+    font-size: 5rem;
+    margin-bottom: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: 10px;
+    letter-spacing: 2px;
+}
+.hero-container p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-family: 'Arial', sans-serif;
+    color: #f0f3f8;
+    font-weight: 400;
+}
+.btn-port1 {
+    background-color: gray;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    width: 10rem;
+    
+}
+.btn-port1:hover {
+    background-color: red;
+}
+.btn-port1 a {
+    font-size: 16px;
+    color: #fff;
+}
+
+.btn-port2 {
+    background-color: gray;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    width: 10rem;
+    
+}
+.btn-port2:hover {
+    background-color: green;
+}
+.btn-port2 a {
+    font-size: 16px;
+    color: #fff;
+}
+
+.btn-port3 {
+    background-color: gray;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    width: 10rem;
+    color: #fff;
+}    
+
+.btn-port3:hover {
+    background-color: brown
+}
+.btn-port3 a {
+    font-size: 16px;
+    color: #fff;
+}

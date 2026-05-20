@@ -1,0 +1,176 @@
+/* Main Projects Section Layout Panel */
+.projects-section {
+  background-color: #030712; /* Premium deep dark background */
+  padding: 100px 6%;
+  color: white;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.projects-heading {
+  color: #22d3ee; /* Glowing Cyan Accent */
+  font-size: 1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-family: 'Sans-Serif', Arial, sans-serif;
+  font-weight: bold;
+  padding-left: 1%;
+}
+
+.projects-subheading {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  max-width: 900px;
+  line-height: 1.6;
+  margin-bottom: 60px;
+  padding-left: 1%;
+}
+
+/* WIDESCREEN GRID CONTAINER */
+.projects-grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 clean horizontal layout columns */
+  gap: 30px;
+  width: 100%;
+  max-width: 1400px;                     /* Matches widescreen scale limits */
+  margin: 0 auto;
+}
+
+/* THE PROJECT CARD CONTAINER */
+.project-card {
+  background-color: #090d16; /* Deep dark slate box background */
+  border-radius: 24px;       /* Smoothly curved corners */
+  border: 1px solid #111827;
+  overflow: hidden;          /* Keeps image corners cleanly bounded */
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Accentuation Highlight */
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #22d3ee;     /* Card border lights up cyan */
+  box-shadow: 0 20px 40px -15px rgba(34, 211, 238, 0.15);
+}
+
+/* IMAGE BOUNDS WRAPPER */
+.project-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 220px;            /* Level image heights across rows */
+  overflow: hidden;
+  background-color: #030712;
+}
+
+.project-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* Prevents image screenshots from warping */
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image-wrapper img {
+  transform: scale(1.06);   /* Subtle zoom effect on hover */
+}
+
+/* Category Badge Float */
+.project-category-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: rgba(3, 7, 18, 0.85);
+  color: #22d3ee;
+  padding: 6px 14px;
+  border-radius: 50px;       /* Pill badge layout shape */
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  backdrop-filter: blur(4px);
+}
+
+/* PROJECT DETAILS CONTENT BOX */
+.project-info-content {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;             /* Keeps box dimensions balanced */
+}
+
+.project-info-content h2 {
+  font-size: 1.5rem;
+  font-family: 'Serif', Georgia, serif;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.project-info-content p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  flex-grow: 1;             /* Keeps buttons sitting uniformly on the bottom line */
+}
+
+/* ACTION BUTTONS HOUSING */
+.project-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Live Demo Button - Filled Cyan */
+.btn-live {
+  background-color: #22d3ee;
+  color: #030712;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-live:hover {
+  background-color: #06b6d4;
+  transform: translateY(-1px);
+}
+
+/* Source Code Button - Transparent Outlined */
+.btn-code {
+  background-color: transparent;
+  color: #cbd5e1;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 11px 22px;
+  text-decoration: none;
+  border-radius: 50px;
+  border: 1px solid #1f2937;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-code:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* Responsive Adaptive Viewports Screen Stacking */
+@media (max-width: 1150px) {
+  .projects-grid-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards wide on small laptops */
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-grid-container {
+    grid-template-columns: 1fr;            /* Single row card stack on phone views */
+    gap: 25px;
+  }
+  .projects-section {
+    padding: 60px 5%;
+  }
+}
